@@ -1,0 +1,57 @@
+# =============================================================================
+# DoFinance — .gitignore
+# =============================================================================
+
+# Dependency directories (root, backend/, frontend/)
+node_modules/
+
+# Environment files containing secrets — never commit these.
+# .env.example files are intentionally kept tracked so new developers
+# can copy them (.env.example -> .env) and fill in their own values.
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+nodemon-debug.log*
+
+# Dependency / tool caches
+.cache/
+.vite/
+.npm/
+.eslintcache
+coverage/
+.nyc_output/
+tmp/
+temp/
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# IDE / editor files
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+*.code-workspace
+*.sublime-project
+*.sublime-workspace

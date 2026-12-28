@@ -1,0 +1,2 @@
+- [Technical Decisions](memory/technical-decisions.md) — Stack, data model, localization decisions
+- [Project Status](memory/project-status.md) — Implementation status, completed work, remaining tasks
