@@ -1,4 +1,4 @@
-# Dofinance — Personal Finance Management Application
+# Dofinance 💸💰🪙 — Personal Finance Management Application
 
 A modern personal finance management application for users in Indonesia. Track income, expenses, categories, budgets, and financial reports with a clean, responsive interface.
 
