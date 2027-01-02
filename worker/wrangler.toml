@@ -1,0 +1,23 @@
+name = "dofinance-api"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# D1 database binding
+# Local development: wrangler creates a local D1 database automatically
+# Production: created via `wrangler d1 create dofinance-production` and
+# the database_id is filled in below after creation.
+[[d1_databases]]
+binding = "DB"
+database_name = "dofinance"
+database_id = "e6e7b636-334f-4657-abd3-7519e81a0009"
+
+# Pages integration (for deployed frontend)
+# pages = "dofinance-frontend"
+
+[vars]
+FRONTEND_URL = "https://dofinance.rinaldoedbm.workers.dev"
+JWT_EXPIRES_IN = "7d"
+
+[observability]
+enabled = true

@@ -1,0 +1,21 @@
+{
+  "name": "dofinance-worker",
+  "version": "1.0.0",
+  "description": "DoFinance API - Cloudflare Workers + D1",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "hono": "^4.4.0",
+    "jose": "^5.2.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

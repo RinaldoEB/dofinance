@@ -1,0 +1,7 @@
+# Local development variables (not secrets)
+FRONTEND_URL=http://localhost:5173
+JWT_EXPIRES_IN=7d
+
+# JWT_SECRET is a secret — set it with:
+#   wrangler secret put JWT_SECRET
+# Do NOT put it here in production.
